@@ -1,0 +1,11 @@
+on early-fs
+    mkdir /mnt/product/persist 0771 system system
+
+service adjust_acdb_path /vendor/bin/init.mmi.acdb.sh
+    class core
+    user root
+    disabled
+    oneshot
+
+on early-boot
+    start adjust_acdb_path

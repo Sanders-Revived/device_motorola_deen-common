@@ -1,0 +1,8 @@
+# Display
+ro.sf.lcd_density=300
+
+# Bluetooth
+bluetooth.device.default_name=motorola one
+
+# Sensors
+ro.hardware.sensors=deen

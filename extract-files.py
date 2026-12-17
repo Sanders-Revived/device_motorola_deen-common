@@ -23,24 +23,22 @@ from extract_utils.tools import patchelf_version_path_map
 from extract_utils.utils import run_cmd
 
 namespace_imports = [
+    'device/motorola/msm8953-common',
     'device/motorola/deen',
+    'vendor/motorola/msm8953-common',
     'hardware/motorola',
     'hardware/qcom-caf/msm8953',
-    'hardware/qcom-caf/wlan',
-    'vendor/qcom/opensource/dataservices',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/display',
 ]
 
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
-    'libgralloc1_shim': lib_fixup_remove,
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/lib/hw/audio.primary.msm8953.so': blob_fixup()
-        .replace_needed('libcutils.so', 'libprocessgroup.so'),
     'vendor/lib/libmot_gpu_mapper.so': blob_fixup()
+        .replace_needed('libwui.so', 'libgui_vendor.so')
         .add_needed('libgui_shim_vendor.so'),
     'vendor/lib/libmmcamera2_pproc_modules.so': blob_fixup()
         .binary_regex_replace(
@@ -48,13 +46,20 @@ blob_fixups: blob_fixups_user_type = {
             b'ro.product.nopefacturer',
         ),
     'vendor/lib/libmmcamera_vstab_module.so': blob_fixup()
-        .binary_regex_replace(b'libgui', b'libwui'),
-    'vendor/lib64/libril-qc-hal-qmi.so': blob_fixup()
-        .add_needed('libcutils_shim.so'),
-    'vendor/bin/charge_only_mode': blob_fixup()
-        .add_needed('libmemset_shim.so'),
-    'vendor/lib/libgralloc1.so': blob_fixup()
-        .replace_needed('libgrallocutils.so', 'libgralloc1_shim.so'),
+        .replace_needed('libgui.so', 'libgui_vendor.so'),
+    (
+        'vendor/lib/libDepthBokehEffect.so',
+        'vendor/lib/libDepthBokehEffect2.so',
+        'vendor/lib/libchromaflash.so',
+        'vendor/lib/libmmcamera_hdr_gb_lib.so',
+        'vendor/lib/liboptizoom.so',
+        'vendor/lib/libseemore.so',
+        'vendor/lib/libubifocus.so',
+        'vendor/lib64/liboptizoom.so',
+        'vendor/lib64/libseemore.so',
+        'vendor/lib64/libubifocus.so',
+    ): blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
 }  # fmt: skip
 
 
@@ -83,5 +88,7 @@ module = ExtractUtilsModule(
 module.add_postprocess_fn(remove_legacy_hidl_dependencies)
 
 if __name__ == '__main__':
-    utils = ExtractUtils.device(module)
+    utils = ExtractUtils.device_with_common(
+        module, 'msm8953-common', module.vendor
+    )
     utils.run()

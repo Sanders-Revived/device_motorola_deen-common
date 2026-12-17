@@ -1,4 +1,5 @@
 runtime_resource_overlay {
     name: "WifiOverlay",
-    proprietary: true
+    theme: "WifiOverlay",
+    vendor: true,
 }

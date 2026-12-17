@@ -1,0 +1,39 @@
+#
+# system props for deen
+#
+
+# Camera
+media.camera.ts.monotonic=1
+
+# Charger
+ro.charger.disable_init_blank=true
+
+# Color Mode
+ro.qualcomm.cabl=0
+
+# Cutout
+ro.support_hide_display_cutout=true
+
+# dex2oat64
+dalvik.vm.boot-dex2oat-cpu-set=0,1,2,3,4,5,6,7
+dalvik.vm.image-dex2oat-cpu-set=4,5,6,7
+dalvik.vm.dex2oat64.enabled=true
+
+# Dexopt
+pm.dexopt.bg-dexopt=everything
+
+# Disable blur
+ro.launcher.blur.appLaunch=0
+
+# Media
+mm.enable.smoothstreaming=true
+
+# Radio
+ril.subscription.types=NV,RUIM
+telephony.lteOnCdmaDevice=1
+
+# Play store
+ro.com.google.clientidbase.am=android-motorola
+ro.com.google.clientidbase.gmm=android-motorola
+ro.com.google.clientidbase.ms=android-motorola
+ro.com.google.clientidbase.yt=android-motorola

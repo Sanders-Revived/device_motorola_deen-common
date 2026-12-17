@@ -1,9 +1,6 @@
 import /vendor/etc/init/hw/init.hidl.sensor.rc
 
-# Egis fps
-import /vendor/etc/init/init.ets.rc
-
-service capsense_reset /system/vendor/bin/capsense_reset
+service capsense_reset /vendor/bin/capsense_reset
    class core
    user system
    group system input
@@ -32,9 +29,3 @@ on boot
 
    # Change group for himax TP factory testing
    chown root oem_5004 /proc/android_touch/self_test
-
-   # Change ownership and permission for vibrator awinic with extra functions
-   chown system system /sys/class/leds/vibrator/seq
-   chmod 0660 /sys/class/leds/vibrator/seq
-   chown system system /sys/class/leds/vibrator/extra
-   chmod 0660 /sys/class/leds/vibrator/extra

@@ -1,0 +1,13 @@
+#
+# system_ext props for deen
+#
+
+# Radio
+persist.data.qmi.adb_logmask=0
+persist.radio.adb_log_on=0
+persist.radio.fi_supported=1
+persist.radio.pb.min.match=7
+
+# Recovery
+ro.recovery.ui.blank_unblank_on_init=false
+ro.recovery.ui.skip_fbdev_powerdown=true

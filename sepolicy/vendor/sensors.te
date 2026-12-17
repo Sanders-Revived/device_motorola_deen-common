@@ -1,3 +1,0 @@
-allow sensors moto_boot_prop:file { getattr open read };
-allow sensors sysfs:file read;
-allow sensors sysfs:dir r_dir_perms;

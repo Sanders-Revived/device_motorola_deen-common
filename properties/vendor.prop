@@ -1,0 +1,34 @@
+# Audio (TFA9874)
+# Deen uses an NXP TFA9874 amplifier, without Qualcomm WSA speaker protection.
+vendor.audio.feature.spkr_prot.enable=false
+persist.vendor.audio.speaker.prot.enable=false
+persist.vendor.audio.fluence.speaker=false
+
+# Camera
+persist.vendor.camera.CDS=off
+persist.vendor.camera.display.lmax=1280x720
+persist.vendor.camera.display.umax=1920x1080
+persist.vendor.camera.dual.camera=0
+persist.vendor.camera.eis.enable=1
+persist.vendor.camera.gyro.disable=0
+persist.vendor.camera.isp.clock.optmz=0
+persist.vendor.camera.stats.test=5
+
+# Radio / DPM / IMS
+ro.vendor.build.vendorprefix=/vendor
+persist.vendor.dpm.feature=1
+persist.vendor.dpm.loglevel=0
+persist.vendor.qti.telephony.vt_cam_interface=2
+persist.vendor.ims.disableADBLogs=1
+persist.vendor.ims.disableDebugDataPathLogs=1
+persist.vendor.ims.disableDebugLogs=1
+persist.vendor.ims.disableIMSLogs=1
+persist.vendor.ims.disableSigHandler=1
+persist.vendor.ims.disableQXDMLogs=1
+persist.vendor.ims.dropset_feature=0
+persist.vendor.ims.vt.enableadb=3
+
+# Sensors
+ro.vendor.sensors.mot_detect=true
+ro.vendor.sensors.mot_ltv=true
+ro.vendor.sensors.sta_detect=true
