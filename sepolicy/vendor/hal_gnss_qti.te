@@ -1,1 +1,0 @@
-allow hal_gnss_qti self:capability net_bind_service;

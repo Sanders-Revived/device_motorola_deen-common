@@ -1,20 +1,13 @@
-install_symlink {
-    name: "dsp_symlink",
-    vendor: true,
-    installed_location: "lib/dsp",
-    symlink_target: "/vendor/dsp",
-}
+//
+// Copyright (C) 2021-2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
 
-install_symlink {
-    name: "ims_libimscamera_jni_symlink",
-    product_specific: true,
-    installed_location: "priv-app/ims/lib/arm64/libimscamera_jni.so",
-    symlink_target: "/system/product/lib64/libimscamera_jni.so",
-}
-
-install_symlink {
-    name: "ims_libimsmedia_jni_symlink",
-    product_specific: true,
-    installed_location: "priv-app/ims/lib/arm64/libimsmedia_jni.so",
-    symlink_target: "/system/product/lib64/libimsmedia_jni.so",
+soong_namespace {
+    imports: [
+        "device/motorola/msm8953-common",
+        "hardware/qcom-caf/msm8953",
+        "vendor/qcom/opensource/display",
+    ],
 }

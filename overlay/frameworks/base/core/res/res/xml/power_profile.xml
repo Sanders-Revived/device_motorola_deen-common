@@ -42,6 +42,8 @@
         <value>102.204</value>
         <value>113.371</value>
         <value>123.085</value>
+        <value>132.5</value>
+        <value>136.0</value>
     </array>
     <item name="cpu.awake">2</item>
     <item name="cpu.suspend">4</item>
