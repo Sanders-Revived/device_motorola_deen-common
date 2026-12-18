@@ -8,7 +8,7 @@
 /dev/block/platform/soc/7824900\.sdhci/by-name/storsec_[ab]      u:object_r:custom_ab_block_device:s0
 
 # Audio ACDB init script
-/(vendor|system/vendor)/bin/init\.mmi\.acdb\.sh                  u:object_r:vendor_qti_init_shell_exec:s0
+/(vendor|system/vendor)/bin/init\.mmi\.acdb\.sh                  u:object_r:qti_init_shell_exec:s0
 
 # Fingerprint (Egistec)
 /dev/esfp0                                                       u:object_r:fingerprint_device:s0
