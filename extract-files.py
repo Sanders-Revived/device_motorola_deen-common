@@ -47,8 +47,6 @@ blob_fixups: blob_fixups_user_type = {
         ),
     'vendor/lib/libmmcamera_vstab_module.so': blob_fixup()
         .replace_needed('libgui.so', 'libgui_vendor.so'),
-    'vendor/lib/libgralloc1.so': blob_fixup()
-        .replace_needed('libgrallocutils.so', 'libgralloc1_shim.so'),
     (
         'vendor/lib/libDepthBokehEffect.so',
         'vendor/lib/libDepthBokehEffect2.so',
