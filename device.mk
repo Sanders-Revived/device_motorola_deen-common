@@ -59,8 +59,7 @@ PRODUCT_PACKAGES += \
     camera.msm8953 \
     android.hardware.camera.provider@2.4-impl \
     android.hardware.camera.provider@2.4-service \
-    libqomx_core \
-    libwui
+    libqomx_core
 
 # Fingerprint
 PRODUCT_PACKAGES += \

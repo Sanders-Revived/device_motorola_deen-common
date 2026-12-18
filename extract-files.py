@@ -38,6 +38,7 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libmot_gpu_mapper.so': blob_fixup()
+        .replace_needed('libwui.so', 'libgui_vendor.so')
         .add_needed('libgui_shim_vendor.so'),
     'vendor/lib/libmmcamera2_pproc_modules.so': blob_fixup()
         .binary_regex_replace(
@@ -45,7 +46,7 @@ blob_fixups: blob_fixups_user_type = {
             b'ro.product.nopefacturer',
         ),
     'vendor/lib/libmmcamera_vstab_module.so': blob_fixup()
-        .binary_regex_replace(b'libgui', b'libwui'),
+        .replace_needed('libgui.so', 'libgui_vendor.so'),
     'vendor/lib/libgralloc1.so': blob_fixup()
         .replace_needed('libgrallocutils.so', 'libgralloc1_shim.so'),
     (
