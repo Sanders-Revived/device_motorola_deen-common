@@ -327,6 +327,8 @@ vendor/bin/hw/android.hardware.keymaster@3.0-service-qti|0c4eead63d780fa1d692e38
 vendor/etc/init/android.hardware.keymaster@3.0-service-qti.rc
 vendor/lib/hw/android.hardware.keymaster@3.0-impl-qti.so|149564adb3ab3a46c0855a8d993c1f7fe69e319d
 vendor/lib64/hw/android.hardware.keymaster@3.0-impl-qti.so|123660733e4803f2549e17b529e7bb5d5ed09460
+vendor/lib/libkeymasterdeviceutils.so|f1a8432b1d679cb2090965ded308bfacdd80d983
+vendor/lib64/libkeymasterdeviceutils.so|3b4d1b97549b15d85254739613fc8d772f716806
 
 # Qualcomm secure environment
 vendor/bin/qseecomd|e43054ef83d7d27a0b1958c693ae07fdac6d73e0
