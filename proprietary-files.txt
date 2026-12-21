@@ -321,6 +321,8 @@ vendor/lib/hw/android.hardware.gatekeeper@1.0-impl-qti.so|6bf802691cbea0503f89d6
 vendor/lib/hw/gatekeeper.msm8953.so|fb3693904e3b26250157ab5be21ef977971a3382
 vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so|fc3e6be77ad7e7a304661485be9e873dac450eaa
 vendor/lib64/hw/gatekeeper.msm8953.so|1086e5dcda7aa2bed7ac015f7850095f6199a1c2
+vendor/lib/libqcbor.so|0f4d12bfa1fc1e77db171ab622fefbb097682683
+vendor/lib64/libqcbor.so|7da5294a577f5a71ede5b3804a026bf69bd025ee
 
 # Keymaster
 vendor/bin/hw/android.hardware.keymaster@3.0-service-qti|0c4eead63d780fa1d692e38af33b5aeaf8be357a
